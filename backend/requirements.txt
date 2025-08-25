@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+firebase-admin
+openai
+PyAudio
+pydub
+SpeechRecognition
+python-multipart
+pytest

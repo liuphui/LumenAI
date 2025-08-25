@@ -1,0 +1,26 @@
+# Ignore everything by default
+
+-
+
+# Don't ignore the following files/directories
+
+!Dockerfile
+!requirements.txt
+!.env
+!firebase.json
+!src/\*\*
+!.dockerignore
+
+# Still ignore Python cache files even if they're in src/
+
+**/**pycache**
+**/_.pyc
+\*\*/_.pyo \*_/_.pyd
+
+# Other common files to ignore
+
+.git/
+.gitignore
+.gcloudignore
+\*.log
+venv/
